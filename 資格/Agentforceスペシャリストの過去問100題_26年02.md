@@ -170,7 +170,10 @@ A. Agentforce
 B. Agent Builder
 C. Model Playground
 
-正解: C
+正解: C ->B ？
+
+Model Playground は本番前にプレイグラウンド環境でプロンプトをテストする。
+Testing CenterはAgent Builderの機能。回答としてはTesting Centerが望ましい。
 
 解説:
 A. Agentforce - AgentforceはSalesforceのAIエージェントプラットフォーム全体を指す名称であり、プロンプトの検証や特定のユーザー発話をテストするための個別のツールではありません。
@@ -642,7 +645,11 @@ A. サービス返答とケースの要約
 B. サービス返答と作業の要約
 C. 返答推奨とセールスの要約
 
-正解: A
+正解: A ？ -> B -> A？
+
+Salesforce公式には、
+Work Summaries が Agentforce Service Assistant の機能として存在する。
+Service Replies と Work Summaries はサービス担当者の業務効率化機能として説明されている。
 
 解説:
 A. サービス返答とケースの要約 - 正解です。サービス返答(Service Replies)は顧客からの問い合わせに対して文脈に沿った回答を生成し、ケースの要約(Case Summaries)はケースの長いやり取りや履歴を自動的に要約します。これらはどちらもサービスセンターのエージェントの負担を減らし、生産性を大幅に向上させるために提供されている主要な生成AI機能です。

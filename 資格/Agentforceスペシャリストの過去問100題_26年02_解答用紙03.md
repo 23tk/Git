@@ -1,0 +1,101 @@
+No. 私の回答 Ans
+1 C C
+2 B B
+3 A A
+4 C C
+5 B B
+6 C C
+7 A A
+8 B B
+9 C C
+10 A A
+11 A A
+12 B C
+13 B B
+14 C C
+15 A A
+16 B B
+17 C C
+18 A A
+19 C C
+20 C C
+21 B B
+22 A A
+23 C C
+24 A A
+25 A A
+26 C C
+27 C C
+28 B B
+29 C C
+30 B B
+31 A A
+32 C C
+33 C C
+34 A A
+35 C C
+36 B B
+37 B B
+38 A A
+39 B B
+40 C C
+41 A A
+42 C A
+43 B B
+44 B B
+45 B B
+46 C C
+47 C C
+48 A A
+49 B C
+50 C C
+51 B B
+52 A A
+53 C C
+54 C C
+55 C C
+56 A A
+57 B B
+58 C C
+59 B B
+60 B B
+61 C C
+62 B C
+63 A A
+64 C C
+65 A A
+66 C C
+67 A A
+68 B B
+69 A A
+70 C C
+71 B B
+72 C C
+73 A A
+74 C C
+75 A A
+76 C A
+77 A C
+78 A A
+79 B B
+80 A A
+81 A A
+82 B B
+83 C C
+84 A A
+85 B B
+86 B B
+87 A A
+88 A A
+89 A A
+90 A A
+91
+92
+93
+94
+95
+96
+97
+98
+99
+100

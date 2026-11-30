@@ -7,6 +7,8 @@
 [Platformアドミニストレーター過去問2024_解答用紙](Platformアドミニストレーター過去問2024_解答用紙.md)
 
 ## Agentforce Specialist
+[Agentforce Specialist 試験対策 Trailhead](AgentforceSpecialist_試験対策_Trailhead.md)
+
 ### 会社の例題集
 [Agentforce Specialist 例題集 Spring ‘25](AgentforceSpecialist例題集Spring‘25.md)
 [Agentforce Specialist 例題集 Spring ‘25_問題だけ](AgentforceSpecialist例題集Spring‘25_問題だけ.md)
@@ -28,3 +30,10 @@
 [Agentforceスペシャリストの過去問100題_26年02](Agentforceスペシャリストの過去問100題_26年02.md)
 [Agentforceスペシャリストの過去問100題_26年02_問題だけ](Agentforceスペシャリストの過去問100題_26年02_問題だけ.md)
 [Agentforceスペシャリストの過去問100題_26年02_解答用紙](Agentforceスペシャリストの過去問100題_26年02_解答用紙.md)
+[Agentforceスペシャリストの過去問100題_26年02_解答用紙04](Agentforceスペシャリストの過去問100題_26年02_解答用紙04.md)
+
+## 次
+Service Cloud ？　よく使われる奴とかがいいかも？
+過去問おじさんに何が情報ないかな？
+てったさんとかが受験したやつとか？
+せっかくだから尖ったやつとか？
