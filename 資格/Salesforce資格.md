@@ -8,6 +8,7 @@
 
 ## Agentforce Specialist
 [Agentforce Specialist 試験対策 Trailhead](AgentforceSpecialist_試験対策_Trailhead.md)
+[Agentforce Specialist 試験対策 Trailhead02](AgentforceSpecialist_試験対策_Trailhead02.md)
 
 ### 会社の例題集
 [Agentforce Specialist 例題集 Spring ‘25](AgentforceSpecialist例題集Spring‘25.md)
@@ -32,7 +33,7 @@
 [Agentforceスペシャリストの過去問100題_26年02_解答用紙](Agentforceスペシャリストの過去問100題_26年02_解答用紙.md)
 [Agentforceスペシャリストの過去問100題_26年02_解答用紙04](Agentforceスペシャリストの過去問100題_26年02_解答用紙04.md)
 
-## 次
+## 次の試験をやるとしたら
 Service Cloud ？　よく使われる奴とかがいいかも？
 過去問おじさんに何が情報ないかな？
 てったさんとかが受験したやつとか？

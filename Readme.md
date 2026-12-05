@@ -15,3 +15,4 @@
 - [金策](金策.md)
 - [資産](資産.md)
 - [ローカルAI](ローカルAI.md)
+- [KIOXIA SSD換装手順](KIOXIA_SSD換装手順.md)
